@@ -1,0 +1,31 @@
+# Build
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+
+# IDE
+.vscode/
+.vs/
+.idea/
+*.sln
+*.vcxproj*
+*.suo
+*.user
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Compiled
+*.exe
+*.dll
+*.so
+*.dylib
+*.o
+*.obj
+*.a
+*.lib
+
+# Models (large files)
+models/*.onnx
